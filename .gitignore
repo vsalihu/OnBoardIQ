@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+server/data/*.json
+server/data/outbox/
+server/uploads/*
+!server/uploads/.gitkeep
+docs/Pass/
+.codex_tmp_docx_media/
+.codex_tmp_docx_zip/
+*.log
